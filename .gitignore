@@ -1,0 +1,25 @@
+# Node modules
+/backend/node_modules/
+/frontend/node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Env
+.env
+
+# Build outputs
+/frontend/dist/
+/frontend/build/
+/backend/dist/
+
+# Editor
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
