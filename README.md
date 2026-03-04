@@ -13,26 +13,6 @@ This is the frontend of the **AI Resume Analyzer** project, built using React an
 
 ---
 
-## 📂 Project Structure
-
-```
-frontend/
-│
-├── src/
-│   ├── components/     # Reusable UI components
-│   ├── pages/          # Page components
-│   ├── services/       # API calls
-│   ├── styles/         # CSS files
-│   ├── App.jsx
-│   └── main.jsx
-│
-├── public/
-├── index.html
-├── package.json
-└── vite.config.js
-```
-
----
 
 ## ⚙️ Installation & Setup
 
@@ -130,14 +110,6 @@ Use `.gitignore` properly.
 ## 🤝 Contributing
 
 Feel free to fork this project and improve it.
-
----
-
-## 📧 Contact
-
-For any queries or collaboration:
-
-* Email: [your-email@example.com](mailto:your-email@example.com)
 
 ---
 
